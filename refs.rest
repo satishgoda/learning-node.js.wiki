@@ -1,1 +1,5 @@
 * https://github.com/manuelkiessling/nodebeginner.org
+* https://www.npmjs.com/
+* http://stackoverflow.com/questions/5926672/where-does-npm-install-packages
+* https://nodejs.org/en/blog/npm/npm-1-0-global-vs-local-installation
+* http://baboon.ir/uploads/2015/06/The.Node_.Beginner.Book_.pdf
